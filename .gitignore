@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+venv/
+data/vector.index
+data/documents.pkl
+data/cluster_model.pkl
